@@ -1,0 +1,38 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.game{
+    width: 500px;
+    text-align: center;
+    font-family: system-ui;
+    color: white;
+    margin: auto;
+}
+.tittle{
+    background: rgb(224, 84, 84);
+    padding: 20px ;
+    font-size: 30px;
+    font-weight: bold;
+    margin: 20px 0px;
+}
+span{
+    color: yellow;
+}
+.grid-box{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px;
+}
+.square{
+    width: 160px;
+    height: 150px;
+    background: rgb(224, 84, 84);
+    font-size: 85px;
+}
+.square:hover{
+    background: rgb(53, 47, 47);
+    cursor: pointer;
+}
+
+
